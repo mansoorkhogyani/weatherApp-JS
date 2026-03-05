@@ -1,10 +1,9 @@
-1.Weather App:
-A simple and interactive Weather Application built with JavaScript, HTML, and CSS that allows users to search for a city and get real-time weather information using the WeatherAPI.
-The application fetches live weather data and displays key information such as temperature, humidity, wind speed, and weather conditions.
+1.Weather App :
+A simple and responsive Weather Application built using HTML, CSS, and Vanilla JavaScript. The app allows users to search for any city and instantly view the current weather conditions using real-time data from WeatherAPI. This project demonstrates API integration, asynchronous JavaScript, and DOM manipulation.
 
-2.Technologies Used: HTML5, CSS3, JavaScript(Vanilla JS), WeatherAPI
+2.Technologies Used : HTML5, CSS3, JavaScript(Vanilla JS), WeatherAPI
 
-3.Features:
+3.Features :
  Search weather by city name, 
  Display current temperature,
  Show humidity percentage,
@@ -14,7 +13,7 @@ The application fetches live weather data and displays key information such as t
  Fetch live weather data using WeatherAPI,
  Simple and user-friendly interface.
 
-4.Concepts Practiced:
+4.Concepts Practiced :
  This project demonstrates:
  Fetch API,
  Async / Await,
@@ -22,15 +21,3 @@ The application fetches live weather data and displays key information such as t
  Event Handling,
  Working with APIs,
  Dynamic UI Updates.
-
-5.How It Works:
- The user enters a city name in the search input,
-When the Search button is clicked, the app sends a request to the WeatherAPI,
-The API returns current weather data in JSON format,
-JavaScript extracts important information such as:
-(Temperature,
- Humidity,
- Wind speed,
- City and country),
- The UI updates dynamically with the fetched data,
-A weather icon is selected based on the temperature.
