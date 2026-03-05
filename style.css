@@ -1,0 +1,199 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #4facfe, #00f2fe, #43e97b, #38f9d7);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= MAIN CARD ================= */
+
+.app {
+    width: 100%;
+    max-width: 900px;
+    min-height: 600px;
+    border-radius: 25px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+/* ================= HEADER ================= */
+
+.app .header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.app .header input {
+    flex: 1;
+    font-size: 1rem;
+    padding: 10px 20px;
+    border-radius: 1.2rem;
+    border: none;
+    outline: none;
+}
+
+.app .header button {
+    padding: 10px 14px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+/* ================= HERO ================= */
+
+.app .hero {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.app .hero img {
+    height: 90px;
+    width: 90px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.app .hero h1 {
+    font-weight: 600;
+}
+
+.app .hero #temp {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.app .hero p {
+    font-size: 1.1rem;
+    margin-top: .5rem;
+}
+
+.app .hero .dets {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.hero .dets img {
+    height: 25px;
+    width: 25px;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 30px;
+}
+
+#windSpeed,
+#humidity{
+    font-size: 25px;
+}
+
+/* ================= FORECAST ================= */
+
+.app .forcast {
+    margin-top: 1.5rem;
+}
+
+.forcast .title {
+    margin-bottom: 1rem;
+}
+
+.nextDays {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+}
+
+.nextDays .day {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.day img {
+    height: 30px;
+    width: 30px;
+    margin: .5rem 0;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .app {
+        padding: 1rem;
+    }
+
+    .app .hero #temp {
+        font-size: 2.5rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    body {
+        padding: .5rem;
+    }
+
+    .app {
+        border-radius: 15px;
+    }
+
+    .app .header {
+        gap: .5rem;
+    }
+
+    .app .header input {
+        font-size: .9rem;
+        padding: 8px 15px;
+    }
+
+    .app .hero img {
+        height: 60px;
+        width: 60px;
+    }
+
+    .app .hero #temp {
+        font-size: 2rem;
+    }
+
+    .days {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

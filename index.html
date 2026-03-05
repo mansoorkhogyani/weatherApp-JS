@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+        <!-- The main app is parent div which has a header, hero and forcast sections -->
+        <main class="app">
+            <!-- The Header section has a serach box (input tag) and a search button -->
+            <section class="header">
+                <input type="text" placeholder="Search" id="searchCity">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </section>
+
+            <!-- The hero section consist of all weather details like city/country name, degree of temp, humidity, wind speed and weather condition -->
+            <section class="hero">
+                <h1 id="countryName">-----</h1>
+                <h2 id="cityName">---</h2>
+                <img src="" alt="" id="logo">
+                <h1 id="temp">--°C</h1>
+                <p id="condition">---</p>
+
+                <!-- The dets div consist of humidity and winds speed with its icons -->
+                <div class="dets">
+                    <div class="humidity flex">
+                        <i class="fa-solid fa-water"></i>
+                        <p id="humidity">--</p>
+                    </div>
+                    <div class="windSpeed flex">
+                        <i class="fa-solid fa-wind"></i>
+                        <p id="windSpeed">--</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- This section is for update app with futuer days forcasting, but this is unavalible -->
+            <section class="forcast">
+                <div class="title">
+                    <h2>5-Days Forecast</h2>
+                </div>
+
+                <div class="nextDays">
+                    <h1>NO FORCASTING AVALIBLE . . . .</h1>
+                </div>
+            </section>
+
+        </main>
+   
+
+    <script src="script.js"></script>
+</body>
+
+</html>
